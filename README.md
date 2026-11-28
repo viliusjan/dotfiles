@@ -25,7 +25,7 @@ brew install stow
 ```bash
 git clone https://github.com/viliusjan/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
-stow */
+stow nvim wezterm zshrc ohmyposh aerospace
 ```
 
 ### 🎛️ Selective Installation
@@ -65,10 +65,10 @@ dotfiles/
 │   └── .config/oh-my-posh/
 ├── 🪟 aerospace/
 │   └── .config/aerospace/
-├── ⌨️ skhd/
-│   └── .config/skhd/
-└── 🐚 zshrc/
-    └── .zshrc
+├── 🐚 zshrc/
+│   └── .zshrc
+├── screenshots/   (images for this README)
+└── wallpaper/
 ```
 
 ## 📸 Screenshots
